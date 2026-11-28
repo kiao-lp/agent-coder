@@ -2,7 +2,7 @@ dependencies:
     apm:
         - path: ./.apm/resources/mcp-fetch
         - git: https://github.com/kiao-lp/mcp-hybridflow.git
-          ref: f2a36b5f8795b48993708e9d87f42f8156cf5ae9
+          ref: v2.0.0
         - path: ./.apm/resources/mcp-markitdown
         - path: ./.apm/resources/mcp-playwright
         - alias: archdia
@@ -10,7 +10,7 @@ dependencies:
           ref: v1.0.1
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
-          ref: v1.0.6
+          ref: v1.0.7
         - alias: kiao-adr
           git: https://github.com/kiao-lp/skill-kiao-adr.git
           ref: v1.0.1
@@ -22,17 +22,17 @@ dependencies:
           ref: v1.0.1
         - alias: markdown-passage-link
           git: https://github.com/kiao-lp/skill-markdown-passage-link.git
-          ref: v1.0.1
+          ref: v1.0.2
         - alias: mindmap
           git: https://github.com/kiao-lp/skill-mindmap.git
           ref: v1.0.1
         - alias: template-lang
           git: https://github.com/kiao-lp/skill-template-lang.git
-          ref: v1.0.1
+          ref: v1.0.2
         - path: ./.apm/resources/coder-guidance
 description: Handles complex coding work.
 name: agent-coder
 targets:
     - codex
     - claude
-version: 1.2.3
+version: 1.2.4
