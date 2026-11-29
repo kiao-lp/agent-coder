@@ -2,7 +2,7 @@ dependencies:
     apm:
         - path: ./.apm/resources/mcp-fetch
         - git: https://github.com/kiao-lp/mcp-hybridflow.git
-          ref: v2.0.0
+          ref: v2.1.0
         - path: ./.apm/resources/mcp-markitdown
         - path: ./.apm/resources/mcp-playwright
         - alias: archdia
@@ -10,7 +10,7 @@ dependencies:
           ref: v1.0.1
         - alias: hybridflow
           git: https://github.com/kiao-lp/skill-hybridflow.git
-          ref: v1.0.7
+          ref: v1.1.0
         - alias: kiao-adr
           git: https://github.com/kiao-lp/skill-kiao-adr.git
           ref: v1.0.1
@@ -35,4 +35,4 @@ name: agent-coder
 targets:
     - codex
     - claude
-version: 1.2.4
+version: 1.2.5
