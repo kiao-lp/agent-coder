@@ -11,10 +11,14 @@ dependencies:
   deployed_files:
   - .agents/skills/coder-guidance
   - .agents/skills/coder-guidance/SKILL.md
+  - .claude/rules/coding-prose.md
+  - .claude/rules/software-design.md
   - .claude/skills/coder-guidance
   - .claude/skills/coder-guidance/SKILL.md
   deployed_file_hashes:
     .agents/skills/coder-guidance/SKILL.md: sha256:fcd1e00f57294e7c97c0c95994ee933d5f1c7fd93e08cf36f118bc4786b65eb8
+    .claude/rules/coding-prose.md: sha256:44d81dd79ef20f441e4235e8537f533ab2eb1677edbb3c323eb7ad273b024f8c
+    .claude/rules/software-design.md: sha256:80d22daa158221fa5460ab2c02eb5a88ffb9c251241b7ef3eef87dd19993d6f8
     .claude/skills/coder-guidance/SKILL.md: sha256:fcd1e00f57294e7c97c0c95994ee933d5f1c7fd93e08cf36f118bc4786b65eb8
   source: local
   local_path: ./.apm/resources/coder-guidance
@@ -394,6 +398,24 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:d42cd7a07270e659751bacafe6e228149f061b0962f3995ac559487e2c6e5431
+- kind: project-relative
+  target: claude
+  value: .claude/rules/coding-prose.md
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/resources/coder-guidance
+  active_owner: ./.apm/resources/coder-guidance
+  content_hash: sha256:44d81dd79ef20f441e4235e8537f533ab2eb1677edbb3c323eb7ad273b024f8c
+- kind: project-relative
+  target: claude
+  value: .claude/rules/software-design.md
+  runtime: null
+  scope: project
+  owners:
+  - ./.apm/resources/coder-guidance
+  active_owner: ./.apm/resources/coder-guidance
+  content_hash: sha256:80d22daa158221fa5460ab2c02eb5a88ffb9c251241b7ef3eef87dd19993d6f8
 - kind: project-relative
   target: claude
   value: .claude/skills/archdia
