@@ -406,7 +406,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d42cd7a07270e659751bacafe6e228149f061b0962f3995ac559487e2c6e5431
+  content_hash: sha256:8bb8245a2659648ed994906cc7bb513fdbcde12a8fc3a67bf4204d61a60a68d3
 - kind: project-relative
   target: claude
   value: .claude/rules/coding-prose.md
@@ -1495,7 +1495,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:2ff708c1562acb2e0459aa62427718aad2a151dd982a3be4ed82f925e14c54b1
+  content_hash: sha256:d1e27e85d21a83c67f6eb8f5dab4f282a216f01cb7e4bd488fc564ce206383e0
 - kind: uri
   target: mcp
   value: fetch
@@ -1631,5 +1631,5 @@ local_deployed_files:
 - .claude/agents/agent-coder.md
 - .codex/agents/agent-coder.toml
 local_deployed_file_hashes:
-  .claude/agents/agent-coder.md: sha256:d42cd7a07270e659751bacafe6e228149f061b0962f3995ac559487e2c6e5431
-  .codex/agents/agent-coder.toml: sha256:2ff708c1562acb2e0459aa62427718aad2a151dd982a3be4ed82f925e14c54b1
+  .claude/agents/agent-coder.md: sha256:8bb8245a2659648ed994906cc7bb513fdbcde12a8fc3a67bf4204d61a60a68d3
+  .codex/agents/agent-coder.toml: sha256:d1e27e85d21a83c67f6eb8f5dab4f282a216f01cb7e4bd488fc564ce206383e0
